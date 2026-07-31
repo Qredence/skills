@@ -42,7 +42,7 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 
 ## Catalogue
 
-**57 skills** in [`skills/figma-agent/`](skills/figma-agent/). Grouped by job below; open a folder for the full `SKILL.md`.
+**62 skills** in [`skills/figma-agent/`](skills/figma-agent/). Grouped by job below; open a folder for the full `SKILL.md`.
 
 ### Accessibility & usability
 
@@ -50,6 +50,7 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 | --- | --- |
 | [`accessibility-audit`](skills/figma-agent/accessibility-audit/) | Checking WCAG-oriented issues visible in Figma before handoff |
 | [`heuristic-evaluation`](skills/figma-agent/heuristic-evaluation/) | Running a Nielsen-heuristics usability pass on a flow |
+| [`improve-ui`](skills/figma-agent/improve-ui/) | Getting up to three evidence-backed improvements for one surface |
 | [`localization-readiness`](skills/figma-agent/localization-readiness/) | Catching clipping, RTL, and translation risks before localization |
 | [`states-completeness-check`](skills/figma-agent/states-completeness-check/) | Verifying empty, loading, error, and interaction states exist |
 | [`visual-consistency-check`](skills/figma-agent/visual-consistency-check/) | Unifying spacing, alignment, and style across a multi-screen flow |
@@ -75,6 +76,7 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 | Skill | Use when |
 | --- | --- |
 | [`base-ui-primitive-composition`](skills/figma-agent/base-ui-primitive-composition/) | Composing overlays from Base UI / Radix-style primitives |
+| [`build-primitive`](skills/figma-agent/build-primitive/) | Specifying or building one reusable component primitive |
 | [`code-connect-mapper`](skills/figma-agent/code-connect-mapper/) | Planning Figma ↔ code mappings for Code Connect |
 | [`component-naming-sync`](skills/figma-agent/component-naming-sync/) | Aligning Figma and code component/prop naming |
 | [`cva-variant-generator`](skills/figma-agent/cva-variant-generator/) | Generating `cva` configs from Figma variants |
@@ -89,6 +91,7 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 | Skill | Use when |
 | --- | --- |
 | [`container-layout-normalizer`](skills/figma-agent/container-layout-normalizer/) | Normalizing container widths, max-width, and padding |
+| [`layout`](skills/figma-agent/layout/) | Fixing reading order, grouping, spacing, and density |
 | [`responsive-breakpoint-check`](skills/figma-agent/responsive-breakpoint-check/) | Verifying auto layout and constraints across breakpoints |
 | [`site-launch-checklist`](skills/figma-agent/site-launch-checklist/) | Pre-publish review for a Figma Sites project |
 
@@ -109,7 +112,7 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 | --- | --- |
 | [`affinity-mapping`](skills/figma-agent/affinity-mapping/) | Clustering open-ended qualitative data into themes |
 | [`competitive-teardown`](skills/figma-agent/competitive-teardown/) | Extracting actionable insights from a competitor flow |
-| [`design-brief-generator`](skills/figma-agent/design-brief-generator/) | Turning a vague ask into a structured design brief |
+| [`design-brief-generator`](skills/figma-agent/design-brief-generator/) | Turning a vague ask into a confirmed design brief |
 | [`journey-map-builder`](skills/figma-agent/journey-map-builder/) | Building a journey map from research or a described experience |
 | [`persona-builder`](skills/figma-agent/persona-builder/) | Creating an evidence-grounded persona from research |
 | [`sticky-synthesis`](skills/figma-agent/sticky-synthesis/) | Clustering FigJam stickies into themes and takeaways |
@@ -133,10 +136,12 @@ Skills are scoped for Figma design work: selection-first by default, evidence ti
 | [`comment-triage`](skills/figma-agent/comment-triage/) | Sorting open comments into actionable buckets |
 | [`deck-from-outline`](skills/figma-agent/deck-from-outline/) | Building a Figma Slides deck from an outline |
 | [`design-change-diff`](skills/figma-agent/design-change-diff/) | Explaining what changed between two design versions |
-| [`design-crit`](skills/figma-agent/design-crit/) | Getting a structured critique before a wider review |
+| [`design-crit`](skills/figma-agent/design-crit/) | Getting an evidence-based critique with severity-ranked findings |
+| [`design-first-ui-prompting`](skills/figma-agent/design-first-ui-prompting/) | Turning a vague UI request into a Figma-ready prompt |
 | [`dev-handoff-prep`](skills/figma-agent/dev-handoff-prep/) | Final Dev Mode readiness pass before engineering |
 | [`file-cleanup`](skills/figma-agent/file-cleanup/) | Reorganizing pages and archiving stale exploration |
 | [`handoff-summary`](skills/figma-agent/handoff-summary/) | Writing a concise context handoff for a teammate |
+| [`polish`](skills/figma-agent/polish/) | Final launch-ready refinement pass without redesign |
 | [`brand-kit-asset-generator`](skills/figma-agent/brand-kit-asset-generator/) | Generating on-brand marketing/social asset variants |
 | [`plugin-widget-recommender`](skills/figma-agent/plugin-widget-recommender/) | Recommending plugins/widgets for a workflow need |
 | [`color-token-format-normalizer`](skills/figma-agent/color-token-format-normalizer/) | Aligning colors to shadcn CSS-variable / HSL format |
