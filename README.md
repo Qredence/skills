@@ -167,15 +167,18 @@ If you are installing for the first time, these cover the most common loops:
 
 ```text
 skills/figma-agent/<skill-name>/SKILL.md   # installable catalogue (source of truth)
+skills/figma-agent/CHANGELOG.md            # catalogue release notes
 archive/                                   # historical material (not installable)
 scripts/                                   # init + validate helpers
 tests/                                     # catalogue integrity checks
+media/                                     # binary assets referenced by docs
 AGENTS.md                                  # maintainer workflow
 ```
 
 | Path | Audience |
 | --- | --- |
 | [`skills/figma-agent/`](skills/figma-agent/) | Users and agents — active skills |
+| [`skills/figma-agent/CHANGELOG.md`](skills/figma-agent/CHANGELOG.md) | Users — catalogue release notes |
 | [`archive/`](archive/) | Maintainers — historical packages as `README.md` only |
 | [`AGENTS.md`](AGENTS.md) | Contributors — create, validate, release |
 | [`SECURITY.md`](SECURITY.md) | Vulnerability reporting |
