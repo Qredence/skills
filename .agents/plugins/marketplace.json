@@ -1,0 +1,20 @@
+{
+  "name": "qredence-curated-plugins",
+  "interface": {
+    "displayName": "Qredence Curated Plugins"
+  },
+  "plugins": [
+    {
+      "name": "gepa-optimize-anything",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gepa-optimize-anything"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

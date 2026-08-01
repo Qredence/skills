@@ -24,6 +24,19 @@ npx skills@latest add qredence/skills --list
 
 Only packages under [`skills/figma-agent/`](skills/figma-agent/) should appear.
 
+## Codex plugin
+
+This repository also contains the repository-backed GEPA Codex plugin. It is a separate surface
+from the `skills.sh` Figma catalogue:
+
+```bash
+codex plugin marketplace add /path/to/qredence/skills
+codex plugin add gepa-optimize-anything@qredence-curated-plugins
+```
+
+The plugin source is [`plugins/gepa-optimize-anything/`](plugins/gepa-optimize-anything/). It is
+not installed from or listed under `skills/figma-agent/`.
+
 ---
 
 ## How skills work
@@ -168,6 +181,8 @@ If you are installing for the first time, these cover the most common loops:
 ```text
 skills/figma-agent/<skill-name>/SKILL.md   # installable catalogue (source of truth)
 skills/figma-agent/CHANGELOG.md            # catalogue release notes
+plugins/gepa-optimize-anything/            # repository-backed Codex plugin
+.agents/plugins/marketplace.json           # repository-local Codex marketplace
 archive/                                   # historical material (not installable)
 scripts/                                   # init + validate helpers
 tests/                                     # catalogue integrity checks
